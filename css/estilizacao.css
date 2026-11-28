@@ -2,3 +2,9 @@ h2, h3, h5, h6{
     font-size:medium;
     color:white;font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
+.cor1{
+    color:black;
+}
+.cor{
+    color:black;font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
