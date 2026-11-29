@@ -1,3 +1,6 @@
+html {
+  scroll-behavior: smooth;
+}
 body{
     display:flex;flex-flow:column;margin:0;padding:0;height:2800px;
 }
@@ -25,8 +28,11 @@ nav{
     justify-content: center;align-self:center;display: flex;gap:5%;margin:0px;
 }
 .bloco1{flex:0.5;}
-.bloco2{flex:1.5;min-width: 0;}
+.bloco2{flex:1.5;min-width: 0;align-items: center;}
 .c1{color:black;}
+.bloco2 a{
+    text-decoration: none;
+}
 .c2{
     background:rgb(235, 97, 120);padding:20px;border-radius:15px;overflow: hidden;
 }
@@ -93,13 +99,13 @@ nav{
 }
 #texto3{
     width:100%;max-width: 350px;height: 350px;text-align:center;
-    color:white;font-family: 'Courier New', Courier, monospace;font-size:60px;
+    color:white;font-family: 'Courier New', Courier, monospace;font-size:50px;
 }
 #blocoQuatro img{
     width:100%;max-width:350px;height:350px;
 }
 #blocoCinco{
-    display:flex;flex-flow:column;gap:50px;
+    display:flex;flex-flow:column;gap:50px;padding-inline: 5px;
 }
 #blocoCinco h3 {
     max-width: 150px;width: 100%;min-height: 50px;margin: 0 auto; border-radius: 15px;justify-content: center; text-align: center;
